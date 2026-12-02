@@ -58,7 +58,7 @@ With a key, pull the rows and write a CSV:
 
 ```bash
 export SPECSTREAM_API_KEY=your_key
-python recipes/nursing_homes.py --list /data/nursing-homes/rating/one-star --rows --max-cents 0      # prices them, charges nothing
+python recipes/nursing_homes.py --list /data/nursing-homes/rating/one-star --rows --max-cents 0      # only prices them
 python recipes/nursing_homes.py --list /data/nursing-homes/rating/one-star --rows --max-cents 2000 --csv one-star.csv
 ```
 
@@ -79,7 +79,7 @@ from specstream_lists import describe, sample, find_lists, rows, write_csv
 describe("/data/nursing-homes")                          # rows, columns, period, last update
 sample("/data/hospitals")                                # the 10 newest rows, free
 find_lists("texas", family="environmental-compliance")   # sub-lists by state and industry
-rows("/data/consumer-complaints", max_cents=0)           # prices the rows waiting, charges nothing
+rows("/data/consumer-complaints", max_cents=0)           # only prices the rows waiting
 rows("/data/environmental-compliance", max_cents=500, new_only=True)   # only the rows your key has not had
 ```
 

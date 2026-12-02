@@ -5,7 +5,7 @@ Every list has a page on https://specstream.ai/data, and its path is the list's 
     describe("/data/funded-startups")            no key: title, rows, columns, price, last update
     sample("/data/funded-startups")              no key: the 10 newest rows, free
     find_lists("funded startups california")     no key: the lists that match, with their row counts
-    rows("/data/funded-startups", max_cents=0)   key: prices the rows waiting, charges nothing
+    rows("/data/funded-startups", max_cents=0)   key: only prices the rows waiting
     rows("/data/funded-startups", max_cents=500, since="2026-11-01")   key: rows up to $5
     rows("/data/funded-startups", max_cents=500, new_only=True)        key: only rows this key has not had
 
@@ -90,8 +90,8 @@ def find_lists(q: str, family: str = "", limit: int = 10) -> list[dict]:
 def rows(page: str, max_cents: int, since: str = "", new_only: bool = False, limit: int = 100) -> list[dict] | dict:
     """Rows dated on or after `since` (default: the last 7 days, or 90 with new_only), oldest first.
 
-    Follows the cursor until max_cents is spent or the list ends. With max_cents=0 nothing is charged and
-    the reply prices what waits instead (rows_waiting, new_rows_waiting, price_cents_all)."""
+    Follows the cursor until max_cents is spent or the list ends. With max_cents=0
+    the reply only prices what waits (rows_waiting, new_rows_waiting, price_cents_all)."""
     key = _key()
     params = {"page": page, "since": since, "limit": limit, "new_only": "true" if new_only else ""}
     if max_cents == 0:
