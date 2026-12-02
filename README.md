@@ -27,7 +27,7 @@ python recipes/consumer_complaints.py
 Companies with consumer complaints to the CFPB: 5,422 rows, complaints received by the CFPB from November 30, 2023 to November 30, 2026
 https://specstream.ai/data/consumer-complaints
 
-Company                                 Complaints, last 12 months  Complaints, last 3 years  Responded on time (%)  Closed with relief (%)
+Company                                 Complaints, last 12 months  Complaints, last 3 years  Responded on time (%)  Closed with relief (%)  ...
 TransUnion Intermediate Holdings, Inc.  2361928                     4636507                   99.9                   55
 Equifax, Inc.                           2036689                     4343513                   99.9                   51.7
 ```
