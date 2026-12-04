@@ -93,7 +93,7 @@ rows("/data/environmental-compliance", max_cents=500, new_only=True)   # only th
 | Rows by API | 5¢ a row the first time, free after |
 | A whole list as CSV or Excel, from its page | 5¢ a row for the first 2,000 rows and 1¢ after, $15 at least |
 | [Monthly Pro Pass](https://specstream.ai/v1/billing/credit-plans/checkout?plan=starter) | $49 a month: 5,000 ready list rows a month across every list and $49 of API credit |
-| Free credit on sign-up | $2, which is 2,000 fast searches, no card |
+| Free credit when you sign up | $2, which is 2,000 fast searches, no card |
 | Fast web search / Extract API | $1 per 1,000 searches / $0.80 per 1,000 pages |
 
 ## Links
@@ -106,6 +106,16 @@ rows("/data/environmental-compliance", max_cents=500, new_only=True)   # only th
 * For environmental engineering: [specstream.ai/for/environmental-engineering](https://specstream.ai/for/environmental-engineering)
 * For fintech and consumer lending: [specstream.ai/for/fintech-consumer-lending](https://specstream.ai/for/fintech-consumer-lending)
 * Prices: [specstream.ai/pricing](https://specstream.ai/pricing)
+
+## Related data and plans
+
+* Open sample with a DOI: [FDA warning letters December 2024 to November 2026](https://zenodo.org/records/24814053)
+* Vendor due diligence for health and finance teams: [due diligence answers](https://specstream.ai/compliance-ddq) and [NIS2 vendor monitoring](https://specstream.ai/nis2-vendor-monitoring)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Live web search and page text inside Clay tables: [specstream.ai/integrations/clay](https://specstream.ai/integrations/clay)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
 
 ## License
 
